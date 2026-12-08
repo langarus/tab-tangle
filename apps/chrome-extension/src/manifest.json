@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Tab Tangle",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Manage, search, and organize browser tabs with a visual dashboard. Search across tabs and close multiple at once.",
   "permissions": ["activeTab", "tabs"],
   "incognito": "not_allowed",
