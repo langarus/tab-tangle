@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Tab Tangle",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Manage, search, and organize browser tabs with a visual dashboard. Search across tabs and close multiple at once.",
   "permissions": ["activeTab", "tabs"],
   "incognito": "not_allowed",
@@ -13,8 +13,7 @@
   },
   "externally_connectable": {
     "matches": [
-      "https://www.tab-tangle.com/*",
-      "https://www.tab-tangle.web.app/*",
+      "https://tab-tangle.web.app/*",
       "http://localhost:3002/*"
     ]
   },

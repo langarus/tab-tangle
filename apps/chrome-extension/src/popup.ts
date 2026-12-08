@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
       // Switch to the existing local dashboard tab
       browser.runtime.sendMessage({ type: "SWITCH_TO_TAB", tabId: localTab.id });
     } else {
-      browser.tabs.create({ url: "https://www.tab-tangle.com/app" });
+      browser.tabs.create({ url: "https://tab-tangle.web.app/app" });
     }
   });
 

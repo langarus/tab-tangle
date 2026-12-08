@@ -29,7 +29,7 @@ https://github.com/user-attachments/assets/9c818a65-55d8-46db-bc79-c30ac1d92a07
 | Firefox | [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/tab-tangle/)                                 |
 | Edge    | [Edge Add-ons](https://microsoftedge.microsoft.com/addons/detail/tab-tangle/bjodmggncigdnbhhmjpkblmnajhpnlmf) |
 
-**Use the dashboard:** [tab-tangle.com](https://www.tab-tangle.com)
+**Use the dashboard:** [tab-tangle.web.app](https://tab-tangle.web.app)
 
 ## How It Works
 

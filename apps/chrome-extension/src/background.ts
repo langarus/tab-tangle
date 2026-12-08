@@ -33,10 +33,8 @@ browser.runtime.onInstalled.addListener(() => {
 });
 
 // Click on extension icon → open or focus the dashboard
-const DASHBOARD_URLS = [
-  "https://www.tab-tangle.com/app",
-  "http://localhost:3002",
-];
+const DASHBOARD_URL = "https://tab-tangle.web.app/app";
+const DASHBOARD_URLS = [DASHBOARD_URL, "http://localhost:3002"];
 
 browser.action.onClicked.addListener(async () => {
   try {
@@ -52,12 +50,12 @@ browser.action.onClicked.addListener(async () => {
       await browser.windows.update(dashboardTab.windowId, { focused: true });
     } else {
       // Open new dashboard tab
-      await browser.tabs.create({ url: "https://www.tab-tangle.com/app" });
+      await browser.tabs.create({ url: DASHBOARD_URL });
     }
   } catch (error) {
     console.error("Error opening dashboard:", error);
     // Fallback: just open a new tab
-    browser.tabs.create({ url: "https://www.tab-tangle.com/app" });
+    browser.tabs.create({ url: DASHBOARD_URL });
   }
 });
 

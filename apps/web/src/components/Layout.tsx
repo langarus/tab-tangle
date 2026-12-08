@@ -110,7 +110,7 @@ export const Layout = ({ children }: PropsWithChildren) => {
                 <ol className="list-decimal list-inside space-y-2 text-blue-800 dark:text-blue-300">
                   <li>Install the Tab Tangle extension</li>
                   <li>
-                    Make sure this page is open at https://www.tab-tangle.com/app
+                    Make sure this page is open at https://tab-tangle.web.app/app
                   </li>
                   <li>
                     The extension will automatically connect and display your tabs

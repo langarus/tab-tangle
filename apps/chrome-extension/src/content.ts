@@ -4,12 +4,11 @@ import type { Runtime } from "webextension-polyfill";
 // Browser API - provided by browser-polyfill.js loaded in manifest
 const browser = (globalThis as any).browser || (globalThis as any).chrome;
 
-// Only run on dashboard pages
-if (
-  window.location.href.includes("localhost:3002") ||
-  window.location.href.includes("tab-tangle.com") ||
-  window.location.href.includes("tab-tangle.web.app")
-) {
+// Only run on dashboard pages. Match the exact origin: a substring match
+// would let any page with the dashboard host in its URL read and close tabs.
+const DASHBOARD_ORIGINS = ["https://tab-tangle.web.app", "http://localhost:3002"];
+
+if (DASHBOARD_ORIGINS.includes(window.location.origin)) {
   // Establish connection to background script
   const port = browser.runtime.connect({ name: "dashboard-bridge" });
 
